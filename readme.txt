@@ -4,7 +4,7 @@ Tags:                    file manager, wp file manager, file browser, upload fil
 Requires at least:       5.8
 Tested up to:            6.7
 Requires PHP:            7.4
-Stable tag:              1.0.1
+Stable tag:              1.0.2
 License:                 GPL-2.0+
 License URI:             https://www.gnu.org/licenses/gpl-2.0.html
 
