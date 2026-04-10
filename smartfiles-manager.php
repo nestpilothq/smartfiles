@@ -3,7 +3,7 @@
  * Plugin Name:       NestPilotHq SmartFiles – File Manager
  * Plugin URI:        https://github.com/nestpilothq/smartfiles
  * Description:       NestPilotHq SmartFiles is a powerful, beautiful WordPress file manager. Browse, upload, rename, move, copy, delete, compress, search, and manage all your WordPress files directly from the admin dashboard. Supports role-based access, dark mode, AI assistant, and works on all hosting providers.
- * Version:           1.0.2
+ * Version:           1.1.0
  * Requires at least: 5.8
  * Requires PHP:      7.4
  * Author:            NestPilotHq
@@ -38,7 +38,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'SMARTFILES_VERSION', '1.0.2' );
+define( 'SMARTFILES_VERSION', '1.1.0' );
 define( 'SMARTFILES_DIR', plugin_dir_path( __FILE__ ) );
 define( 'SMARTFILES_URL', plugin_dir_url( __FILE__ ) );
 define( 'SMARTFILES_BASENAME', plugin_basename( __FILE__ ) );

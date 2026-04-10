@@ -3,6 +3,10 @@
 All notable changes to SmartFiles will be documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## 1.1.0 — 2026-04-10
+
+- Initial Public release
+
 ## 1.0.2 — 2026-04-10
 
 - Initial public release of NestPilotHq SmartFiles
