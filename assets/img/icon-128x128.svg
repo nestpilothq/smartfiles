@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+
+  <!-- Outer dark background -->
+  <rect width="128" height="128" rx="26" fill="#0F172A"/>
+
+  <!-- Subtle inner border -->
+  <rect x="0.5" y="0.5" width="127" height="127" rx="25.5" fill="none" stroke="#1E293B" stroke-width="0.8"/>
+
+  <!-- Blue accent square -->
+  <rect x="14" y="14" width="100" height="100" rx="20" fill="#2563EB"/>
+
+  <!-- Inner highlight ring -->
+  <rect x="14" y="14" width="100" height="100" rx="20" fill="none" stroke="#3B82F6" stroke-width="1" stroke-opacity="0.5"/>
+
+  <!-- Top highlight for depth -->
+  <rect x="14" y="14" width="100" height="40" rx="20" fill="white" fill-opacity="0.05"/>
+
+  <!-- Folder body -->
+  <path d="M34 82 C34 76 38 72 44 72 L56 72 L60 77 L84 77 C90 77 94 81 94 87 L94 99 C94 105 90 108 84 108 L44 108 C38 108 34 105 34 99 Z"
+    fill="none" stroke="white" stroke-width="4.5" stroke-linejoin="round"/>
+
+  <!-- Upload arrow -->
+  <line x1="64" y1="87" x2="64" y2="102" stroke="white" stroke-width="4.5" stroke-linecap="round"/>
+  <polyline points="56 94 64 87 72 94" fill="none" stroke="white" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Small decorative dot -->
+  <circle cx="96" cy="32" r="2.5" fill="white" fill-opacity="0.3"/>
+  <circle cx="104" cy="24" r="1.8" fill="white" fill-opacity="0.2"/>
+</svg>

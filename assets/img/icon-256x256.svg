@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+
+  <!-- Outer dark background -->
+  <rect width="256" height="256" rx="52" fill="#0F172A"/>
+
+  <!-- Subtle inner border -->
+  <rect x="1" y="1" width="254" height="254" rx="51" fill="none" stroke="#1E293B" stroke-width="1"/>
+
+  <!-- Blue accent square — main icon bg -->
+  <rect x="28" y="28" width="200" height="200" rx="40" fill="#2563EB"/>
+
+  <!-- Inner highlight ring -->
+  <rect x="28" y="28" width="200" height="200" rx="40" fill="none" stroke="#3B82F6" stroke-width="1.5" stroke-opacity="0.5"/>
+
+  <!-- Top highlight for depth -->
+  <rect x="28" y="28" width="200" height="80" rx="40" fill="white" fill-opacity="0.04"/>
+
+  <!-- Folder body -->
+  <path d="M68 164 C68 152 76 144 88 144 L112 144 L120 154 L168 154 C180 154 188 162 188 174 L188 198 C188 210 180 218 168 218 L88 218 C76 218 68 210 68 198 Z"
+    fill="none" stroke="white" stroke-width="8" stroke-linejoin="round"/>
+
+  <!-- Upload arrow vertical line -->
+  <line x1="128" y1="174" x2="128" y2="208" stroke="white" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- Upload arrow head -->
+  <polyline points="110 191 128 174 146 191"
+    fill="none" stroke="white" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Small decorative dots — top right -->
+  <circle cx="196" cy="60" r="4" fill="white" fill-opacity="0.3"/>
+  <circle cx="210" cy="48" r="3" fill="white" fill-opacity="0.2"/>
+  <circle cx="210" cy="72" r="2.5" fill="white" fill-opacity="0.15"/>
+
+  <!-- Small decorative dots — bottom left -->
+  <circle cx="46"  cy="196" r="3" fill="white" fill-opacity="0.15"/>
+  <circle cx="58"  cy="210" r="2" fill="white" fill-opacity="0.1"/>
+</svg>

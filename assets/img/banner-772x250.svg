@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 772 250" width="772" height="250">
+  <defs>
+    <clipPath id="banner-clip">
+      <rect width="772" height="250" rx="0"/>
+    </clipPath>
+  </defs>
+
+  <!-- Base background -->
+  <rect width="772" height="250" fill="#0F172A"/>
+
+  <!-- Subtle grid lines horizontal -->
+  <line x1="0" y1="50"  x2="772" y2="50"  stroke="#1E293B" stroke-width="0.5"/>
+  <line x1="0" y1="100" x2="772" y2="100" stroke="#1E293B" stroke-width="0.5"/>
+  <line x1="0" y1="150" x2="772" y2="150" stroke="#1E293B" stroke-width="0.5"/>
+  <line x1="0" y1="200" x2="772" y2="200" stroke="#1E293B" stroke-width="0.5"/>
+
+  <!-- Subtle grid lines vertical -->
+  <line x1="100" y1="0" x2="100" y2="250" stroke="#1E293B" stroke-width="0.5"/>
+  <line x1="200" y1="0" x2="200" y2="250" stroke="#1E293B" stroke-width="0.5"/>
+  <line x1="300" y1="0" x2="300" y2="250" stroke="#1E293B" stroke-width="0.5"/>
+  <line x1="400" y1="0" x2="400" y2="250" stroke="#1E293B" stroke-width="0.5"/>
+  <line x1="500" y1="0" x2="500" y2="250" stroke="#1E293B" stroke-width="0.5"/>
+  <line x1="600" y1="0" x2="600" y2="250" stroke="#1E293B" stroke-width="0.5"/>
+  <line x1="700" y1="0" x2="700" y2="250" stroke="#1E293B" stroke-width="0.5"/>
+
+  <!-- Glow orbs for depth -->
+  <circle cx="680" cy="50"  r="120" fill="#2563EB" fill-opacity="0.10"/>
+  <circle cx="720" cy="210" r="90"  fill="#7C3AED" fill-opacity="0.08"/>
+  <circle cx="30"  cy="200" r="100" fill="#0EA5E9" fill-opacity="0.07"/>
+
+  <!-- Icon container -->
+  <rect x="40" y="52" width="80" height="80" rx="20" fill="#2563EB"/>
+  <rect x="40" y="52" width="80" height="80" rx="20" fill="none" stroke="#3B82F6" stroke-width="1" stroke-opacity="0.6"/>
+
+  <!-- Folder icon inside box -->
+  <path d="M55 108 C55 102 59 98 65 98 L77 98 L82 104 L103 104 C109 104 113 108 113 114 L113 128 C113 134 109 138 103 138 L65 138 C59 138 55 134 55 128 Z"
+    fill="none" stroke="white" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="84" y1="113" x2="84" y2="129" stroke="white" stroke-width="3" stroke-linecap="round"/>
+  <polyline points="76 121 84 113 92 121" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Plugin name -->
+  <text x="140" y="100"
+    font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+    font-size="44" font-weight="700" fill="#F8FAFC" letter-spacing="-1">SmartFiles</text>
+
+  <!-- Subtitle -->
+  <text x="141" y="122"
+    font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+    font-size="13" font-weight="400" fill="#64748B" letter-spacing="2">WORDPRESS FILE MANAGER  ·  BY NESTPILOTHQ</text>
+
+  <!-- Horizontal rule -->
+  <line x1="140" y1="136" x2="580" y2="136" stroke="#1E3A5F" stroke-width="1"/>
+
+  <!-- Feature pills -->
+  <!-- Dark Mode -->
+  <rect x="140" y="148" width="80" height="24" rx="12" fill="#1E3A5F"/>
+  <circle cx="156" cy="160" r="4" fill="#60A5FA"/>
+  <text x="165" y="164"
+    font-family="-apple-system, sans-serif" font-size="11" fill="#93C5FD">Dark Mode</text>
+
+  <!-- AI Assistant -->
+  <rect x="230" y="148" width="92" height="24" rx="12" fill="#2D1B69"/>
+  <circle cx="246" cy="160" r="4" fill="#A78BFA"/>
+  <text x="255" y="164"
+    font-family="-apple-system, sans-serif" font-size="11" fill="#C4B5FD">AI Assistant</text>
+
+  <!-- Role Access -->
+  <rect x="332" y="148" width="88" height="24" rx="12" fill="#064E3B"/>
+  <circle cx="348" cy="160" r="4" fill="#34D399"/>
+  <text x="357" y="164"
+    font-family="-apple-system, sans-serif" font-size="11" fill="#6EE7B7">Role Access</text>
+
+  <!-- Analytics -->
+  <rect x="430" y="148" width="78" height="24" rx="12" fill="#451A03"/>
+  <circle cx="446" cy="160" r="4" fill="#FBBF24"/>
+  <text x="455" y="164"
+    font-family="-apple-system, sans-serif" font-size="11" fill="#FDE68A">Analytics</text>
+
+  <!-- No FTP -->
+  <rect x="518" y="148" width="64" height="24" rx="12" fill="#1E293B"/>
+  <circle cx="534" cy="160" r="4" fill="#94A3B8"/>
+  <text x="543" y="164"
+    font-family="-apple-system, sans-serif" font-size="11" fill="#CBD5E1">No FTP</text>
+
+  <!-- Right side UI mockup preview -->
+  <!-- Mockup window frame -->
+  <rect x="610" y="36" width="148" height="118" rx="10" fill="#1E293B" stroke="#334155" stroke-width="0.8"/>
+  <!-- Window chrome bar -->
+  <rect x="610" y="36" width="148" height="22" rx="10" fill="#0F172A"/>
+  <rect x="610" y="46" width="148" height="12" fill="#0F172A"/>
+  <!-- Traffic lights -->
+  <circle cx="624" cy="47" r="4" fill="#EF4444" fill-opacity="0.8"/>
+  <circle cx="636" cy="47" r="4" fill="#F59E0B" fill-opacity="0.8"/>
+  <circle cx="648" cy="47" r="4" fill="#10B981" fill-opacity="0.8"/>
+  <!-- Fake breadcrumb bar -->
+  <rect x="618" y="62" width="60" height="6" rx="3" fill="#334155"/>
+  <!-- File cards row 1 -->
+  <rect x="618" y="76"  width="30" height="26" rx="5" fill="#1E3A5F"/>
+  <rect x="654" y="76"  width="30" height="26" rx="5" fill="#312E81"/>
+  <rect x="690" y="76"  width="30" height="26" rx="5" fill="#064E3B"/>
+  <rect x="726" y="76"  width="24" height="26" rx="5" fill="#1C1917"/>
+  <!-- File name stubs row 1 -->
+  <rect x="618" y="106" width="30" height="5" rx="2" fill="#334155"/>
+  <rect x="654" y="106" width="30" height="5" rx="2" fill="#334155"/>
+  <rect x="690" y="106" width="30" height="5" rx="2" fill="#334155"/>
+  <rect x="726" y="106" width="24" height="5" rx="2" fill="#334155"/>
+  <!-- File cards row 2 -->
+  <rect x="618" y="118" width="30" height="26" rx="5" fill="#1C1917"/>
+  <rect x="654" y="118" width="30" height="26" rx="5" fill="#1E3A5F"/>
+  <rect x="690" y="118" width="30" height="26" rx="5" fill="#312E81"/>
+  <rect x="726" y="118" width="24" height="26" rx="5" fill="#064E3B"/>
+  <!-- File name stubs row 2 -->
+  <rect x="618" y="148" width="30" height="5" rx="2" fill="#334155"/>
+  <rect x="654" y="148" width="30" height="5" rx="2" fill="#334155"/>
+  <rect x="690" y="148" width="30" height="5" rx="2" fill="#334155"/>
+  <rect x="726" y="148" width="24" height="5" rx="2" fill="#334155"/>
+
+  <!-- Upload icon in first card -->
+  <line x1="633" y1="95" x2="633" y2="88" stroke="#60A5FA" stroke-width="1.5" stroke-linecap="round"/>
+  <polyline points="630 91 633 88 636 91" fill="none" stroke="#60A5FA" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Folder icon in second card -->
+  <path d="M660 87 C660 85 661 84 663 84 L666 84 L667 85 L673 85 C675 85 676 86 676 88 L676 93 C676 95 675 96 673 96 L663 96 C661 96 660 95 660 93 Z" fill="none" stroke="#A78BFA" stroke-width="1.2" stroke-linejoin="round"/>
+
+  <!-- Bottom domain text -->
+  <text x="386" y="228"
+    font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif"
+    font-size="11" fill="#334155" text-anchor="middle" letter-spacing="1">nestpilothq.com</text>
+
+  <!-- Version badge -->
+  <rect x="696" y="220" width="56" height="18" rx="9" fill="#1E293B" stroke="#334155" stroke-width="0.5"/>
+  <text x="724" y="232"
+    font-family="-apple-system, sans-serif"
+    font-size="10" fill="#64748B" text-anchor="middle">v1.0.0</text>
+</svg>
