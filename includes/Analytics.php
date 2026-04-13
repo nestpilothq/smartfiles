@@ -17,6 +17,10 @@
 
 namespace SmartFiles;
 
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
 /**
  * Provides storage analytics for the managed file root.
  */
