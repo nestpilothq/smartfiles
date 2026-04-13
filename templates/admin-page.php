@@ -23,11 +23,16 @@ $safe_theme  = in_array( $saved_theme, [ 'light', 'dark', 'system' ], true )
 <style>
   /* Let SmartFiles fill the content area beside the WP sidebar */
   #wpbody-content { padding-bottom: 0 !important; }
-  #wpbody-content > .notice,
+  /* Hide native WP admin notices on the SmartFiles page so the React app
+     gets a clean canvas — but keep our own review notice visible. */
+  #wpbody-content > .notice:not(.sf-review-notice),
   #wpbody-content > .update-nag,
-  #wpbody-content > .updated,
+  #wpbody-content > .updated:not(.sf-review-notice),
   #wpbody-content > .error { display: none !important; }
   #wpfooter { display: none !important; }
+  .smartfiles-admin-page {
+
+  }
 
   #smartfiles-wrap {
     position: relative;
@@ -65,24 +70,29 @@ $safe_theme  = in_array( $saved_theme, [ 'light', 'dark', 'system' ], true )
     var saved = <?php echo wp_json_encode( $safe_theme ); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- wp_json_encode is safe for JSON in script context. ?>;
     var wrap  = document.getElementById('smartfiles-wrap');
     var root  = document.getElementById('smartfiles-root');
-    if (!wrap || !root) return;
+    var wpwrap  = document.getElementById('wpwrap');
+    if (!wrap || !root ||!wpwrap) return;
 
     function applyTheme(theme) {
       if (theme === 'dark') {
         wrap.classList.add('sf-dark');
         root.classList.add('sf-dark');
+        wpwrap.classList.add('sf-dark');
       } else if (theme === 'light') {
         wrap.classList.remove('sf-dark');
         root.classList.remove('sf-dark');
+        wpwrap.classList.remove('sf-dark');
       } else {
         var prefersDark = window.matchMedia &&
                           window.matchMedia('(prefers-color-scheme: dark)').matches;
         if (prefersDark) {
           wrap.classList.add('sf-dark');
           root.classList.add('sf-dark');
+          wpwrap.classList.add('sf-dark');
         } else {
           wrap.classList.remove('sf-dark');
           root.classList.remove('sf-dark');
+          wpwrap.classList.remove('sf-dark');
         }
       }
     }

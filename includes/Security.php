@@ -32,16 +32,74 @@ class Security {
 	 * @var string[]
 	 */
 	private static $safe_mimes = array(
+		// Images.
 		'image/jpeg',
 		'image/png',
 		'image/gif',
 		'image/webp',
 		'image/svg+xml',
+		'image/bmp',
+		'image/x-icon',
+		'image/vnd.microsoft.icon',
+		// Documents.
 		'application/pdf',
+		'application/msword',
+		'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
+		'application/vnd.ms-excel',
+		'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet',
+		'application/vnd.ms-powerpoint',
+		'application/vnd.openxmlformats-officedocument.presentationml.presentation',
+		'application/rtf',
+		// Text / code.
 		'text/plain',
 		'text/csv',
+		'text/html',
+		'text/css',
+		'text/xml',
+		'text/markdown',
+		'text/x-markdown',
+		'text/x-php',
+		'text/x-python',
+		'text/x-shellscript',
+		'text/x-sql',
+		'text/x-yaml',
+		'text/yaml',
+		'text/calendar',
 		'application/json',
+		'application/javascript',
+		'application/x-javascript',
+		'text/javascript',
+		'application/xml',
+		'application/x-httpd-php',
+		'application/x-sh',
+		'application/sql',
+		'application/x-sql',
+		// Archives.
 		'application/zip',
+		'application/x-zip-compressed',
+		'application/gzip',
+		'application/x-gzip',
+		'application/x-tar',
+		'application/x-rar-compressed',
+		'application/x-7z-compressed',
+		'application/x-bzip2',
+		// Fonts.
+		'font/woff',
+		'font/woff2',
+		'font/ttf',
+		'font/otf',
+		'application/font-woff',
+		'application/x-font-woff',
+		'application/x-font-ttf',
+		// Media.
+		'audio/mpeg',
+		'audio/ogg',
+		'audio/wav',
+		'video/mp4',
+		'video/webm',
+		'video/ogg',
+		// Other.
+		'application/octet-stream',
 	);
 
 	/**
@@ -143,14 +201,20 @@ class Security {
 		// WordPress sanitization: removes special chars, whitespace normalization.
 		$filename = sanitize_file_name( $filename );
 
+		// Administrators can upload any file type — a file manager must not
+		// restrict the admin who has full server access anyway.
+		if ( current_user_can( 'manage_options' ) ) {
+			return $filename;
+		}
+
 		$ext = strtolower( pathinfo( $filename, PATHINFO_EXTENSION ) );
 
-		// Blocked extensions are always rejected regardless of any other setting.
+		// Blocked extensions are always rejected for non-admin users.
 		if ( in_array( $ext, SMARTFILES_EXT_BLOCKED, true ) ) {
 			throw new \Exception( 'File type not permitted', 403 );
 		}
 
-		// Only extensions in the safe list (blocked ones already stripped) are allowed.
+		// Only extensions in the safe list are allowed for non-admin users.
 		if ( ! in_array( $ext, SMARTFILES_EXT_SAFE, true ) ) {
 			throw new \Exception( 'File type not allowed', 403 );
 		}

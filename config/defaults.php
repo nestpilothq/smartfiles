@@ -22,6 +22,7 @@ return [
     'max_upload_size'      => SMARTFILES_MAX_UPLOAD_BYTES,
     'allowed_extensions'   => SMARTFILES_EXT_SAFE,
     'enable_archive'       => true,
+    'allow_zip_upload'     => true,
     'enable_search'        => true,
     'enable_audit_log'     => true,
     'audit_log_retention'  => 30,                  // days to keep log entries

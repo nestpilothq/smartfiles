@@ -1095,6 +1095,7 @@ class Ajax {
 				'show_sensitive_files',
 				'max_upload_size',
 				'enable_archive',
+				'allow_zip_upload',
 				'enable_search',
 				'enable_audit_log',
 				'audit_log_retention',
@@ -1140,6 +1141,7 @@ class Ajax {
 				'show_hidden_files'    => 'rest_sanitize_boolean',
 				'show_sensitive_files' => 'rest_sanitize_boolean',
 				'enable_archive'       => 'rest_sanitize_boolean',
+				'allow_zip_upload'     => 'rest_sanitize_boolean',
 				'enable_search'        => 'rest_sanitize_boolean',
 				'enable_audit_log'     => 'rest_sanitize_boolean',
 				'audit_log_retention'  => 'absint',
@@ -1284,6 +1286,10 @@ class Ajax {
 	 */
 	public static function compress_files( \WP_REST_Request $request ): \WP_REST_Response|\WP_Error {
 		try {
+			if ( ! get_option( 'smartfiles_enable_archive', true ) ) {
+				throw new \Exception( 'Archive feature is disabled. Enable it in Settings.', 403 );
+			}
+
 			$raw_paths   = $request->get_param( 'paths' );
 			$destination = Security::sanitize_request_path( $request, 'destination' );
 			$name        = sanitize_file_name( $request->get_param( 'name' ) ?? '' );
@@ -1319,6 +1325,10 @@ class Ajax {
 	 */
 	public static function extract_archive( \WP_REST_Request $request ): \WP_REST_Response|\WP_Error {
 		try {
+			if ( ! get_option( 'smartfiles_enable_archive', true ) ) {
+				throw new \Exception( 'Archive feature is disabled. Enable it in Settings.', 403 );
+			}
+
 			$path        = Security::sanitize_request_path( $request, 'path' );
 			$destination = Security::sanitize_request_path( $request, 'destination' );
 

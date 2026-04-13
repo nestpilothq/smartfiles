@@ -3,6 +3,10 @@
 All notable changes to SmartFiles will be documented here.
 Format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/).
 
+## 1.2.0 — 2026-04-13
+
+- Release 1.2.0
+
 ## 1.1.0 — 2026-04-10
 
 - Initial Public release

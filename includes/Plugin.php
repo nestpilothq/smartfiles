@@ -90,6 +90,12 @@ class Plugin {
 		add_action( 'admin_menu', array( Admin::class, 'init' ) );
 		add_action( 'rest_api_init', array( Ajax::class, 'register' ) );
 
+		// Dismissible review request notice.
+		// Also record install date here so existing installs (upgraded without
+		// a fresh activation) start the 7-day clock from first load.
+		ReviewNotice::record_install_date();
+		ReviewNotice::init();
+
 		// Schedule daily log purge if not already registered.
 		if ( ! wp_next_scheduled( 'smartfiles_purge_logs' ) ) {
 			wp_schedule_event( time(), 'daily', 'smartfiles_purge_logs' );
@@ -177,6 +183,9 @@ class Plugin {
 	 */
 	public static function activate() {
 		global $wp_version;
+
+		// Record install date on first activation for the review notice.
+		ReviewNotice::record_install_date();
 
 		if ( version_compare( PHP_VERSION, '7.4', '<' ) ) {
 			deactivate_plugins( SMARTFILES_BASENAME );

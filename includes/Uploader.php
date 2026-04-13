@@ -68,8 +68,20 @@ class Uploader {
 		// Validate filename and extension.
 		$filename = Security::validate_filename( $uploaded['name'] );
 
-		// Validate mime type of actual file content — not just extension.
-		if ( ! Security::is_safe_mime( $uploaded['tmp_name'] ) ) {
+		$ext      = strtolower( pathinfo( $filename, PATHINFO_EXTENSION ) );
+		$is_admin = current_user_can( 'manage_options' );
+
+		// Block archive uploads when the setting is disabled (non-admins always blocked, admins check setting).
+		if ( in_array( $ext, SMARTFILES_EXT_ARCHIVES, true )
+			&& ! get_option( 'smartfiles_allow_zip_upload', true )
+			&& ! $is_admin
+		) {
+			throw new \Exception( 'Archive file uploads are disabled.', 403 );
+		}
+
+		// Validate MIME type — admins skip this check entirely since they
+		// need to upload code files whose MIME types WP doesn't recognize.
+		if ( ! $is_admin && ! Security::is_safe_mime( $uploaded['tmp_name'] ) ) {
 			throw new \Exception( 'File content does not match its extension', 403 );
 		}
 
@@ -212,8 +224,9 @@ class Uploader {
 			throw new \Exception( 'Failed to move uploaded file', 500 );
 		}
 
-		// Set safe permissions.
-		chmod( $final_path, FS_CHMOD_FILE ); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_system_operations_chmod
+		// Set safe permissions — FS_CHMOD_FILE may not be defined in REST context.
+		$perms = defined( 'FS_CHMOD_FILE' ) ? FS_CHMOD_FILE : 0644;
+		chmod( $final_path, $perms ); // phpcs:ignore WordPress.WP.AlternativeFunctions.file_system_operations_chmod
 
 		Logger::log( 'upload', $final_path );
 

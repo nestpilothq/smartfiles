@@ -33,13 +33,13 @@ class Admin {
 	 */
 	public static function init() {
 		add_menu_page(
-			__( 'SmartFiles', 'smartfiles-manager' ),
-			__( 'SmartFiles', 'smartfiles-manager' ),
+			__( 'Smart Files', 'smartfiles-manager' ),
+			__( 'Smart Files', 'smartfiles-manager' ),
 			SMARTFILES_CAP_SETTINGS,
 			'smartfiles-manager',
 			array( self::class, 'render_page' ),
 			'dashicons-portfolio',
-			76
+			65.1
 		);
 
 		add_action( 'admin_enqueue_scripts', array( self::class, 'enqueue_assets' ) );
@@ -88,7 +88,7 @@ class Admin {
 				'pluginUrl'    => SMARTFILES_URL,
 				'version'      => SMARTFILES_VERSION,
 				'aiEnabled'    => AIAssistant::is_enabled(),
-				'archiveAvail' => Archiver::check_available(),
+				'archiveAvail' => Archiver::check_available() && (bool) get_option( 'smartfiles_enable_archive', true ),
 				'maxUploadMb'  => round( SMARTFILES_MAX_UPLOAD_BYTES / 1048576 ),
 				'debug'        => defined( 'WP_DEBUG' ) && WP_DEBUG, // @phpstan-ignore booleanAnd.rightAlwaysTrue
 			)

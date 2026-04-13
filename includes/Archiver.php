@@ -233,9 +233,14 @@ class Archiver {
 				throw new \Exception( 'Archive contains absolute path entry: ' . $name, 403 );
 			}
 
-			// Block dangerous file extensions.
+			// Block dangerous file extensions for non-admin users.
+			// Admins can extract archives containing any file type.
 			$ext = strtolower( pathinfo( $name, PATHINFO_EXTENSION ) );
-			if ( ! empty( $ext ) && defined( 'SMARTFILES_EXT_BLOCKED' ) && in_array( $ext, SMARTFILES_EXT_BLOCKED, true ) ) {
+			if ( ! current_user_can( 'manage_options' )
+				&& ! empty( $ext )
+				&& defined( 'SMARTFILES_EXT_BLOCKED' )
+				&& in_array( $ext, SMARTFILES_EXT_BLOCKED, true )
+			) {
 				$zip->close();
 				// phpcs:ignore WordPress.Security.EscapeOutput.ExceptionNotEscaped
 				throw new \Exception( 'Archive contains a blocked file type: ' . $ext, 403 );

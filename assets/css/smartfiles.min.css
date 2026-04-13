@@ -1145,14 +1145,23 @@ video {
 .sf-bottom-4 {
   bottom: 1rem;
 }
+.sf-bottom-5 {
+  bottom: 1.25rem;
+}
 .sf-right-4 {
   right: 1rem;
+}
+.sf-right-5 {
+  right: 1.25rem;
 }
 .sf-z-30 {
   z-index: 30;
 }
 .sf-z-50 {
   z-index: 50;
+}
+.sf-m-0 {
+  margin: 0px;
 }
 .sf-mx-1 {
   margin-left: 0.25rem;
@@ -1165,6 +1174,15 @@ video {
 .sf-mx-auto {
   margin-left: auto;
   margin-right: auto;
+}
+.sf-mb-0 {
+  margin-bottom: 0px;
+}
+.sf-mb-1 {
+  margin-bottom: 0.25rem;
+}
+.sf-mb-1\.5 {
+  margin-bottom: 0.375rem;
 }
 .sf-mb-2 {
   margin-bottom: 0.5rem;
@@ -1181,11 +1199,20 @@ video {
 .sf-mr-1 {
   margin-right: 0.25rem;
 }
+.sf-mt-0\.5 {
+  margin-top: 0.125rem;
+}
 .sf-mt-1 {
   margin-top: 0.25rem;
 }
+.sf-mt-2 {
+  margin-top: 0.5rem;
+}
 .sf-mt-3 {
   margin-top: 0.75rem;
+}
+.sf-inline-block {
+  display: inline-block;
 }
 .sf-flex {
   display: flex;
@@ -1207,6 +1234,9 @@ video {
 }
 .sf-h-12 {
   height: 3rem;
+}
+.sf-h-14 {
+  height: 3.5rem;
 }
 .sf-h-16 {
   height: 4rem;
@@ -1241,8 +1271,14 @@ video {
 .sf-w-12 {
   width: 3rem;
 }
+.sf-w-14 {
+  width: 3.5rem;
+}
 .sf-w-16 {
   width: 4rem;
+}
+.sf-w-2 {
+  width: 0.5rem;
 }
 .sf-w-2\.5 {
   width: 0.625rem;
@@ -1321,11 +1357,25 @@ video {
      -moz-user-select: none;
           user-select: none;
 }
+.sf-select-text {
+  -webkit-user-select: text;
+     -moz-user-select: text;
+          user-select: text;
+}
 .sf-grid-cols-2 {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
+.sf-grid-cols-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
 .sf-flex-col {
   flex-direction: column;
+}
+.sf-flex-wrap {
+  flex-wrap: wrap;
+}
+.sf-items-start {
+  align-items: flex-start;
 }
 .sf-items-center {
   align-items: center;
@@ -1357,6 +1407,9 @@ video {
 .sf-gap-4 {
   gap: 1rem;
 }
+.sf-gap-5 {
+  gap: 1.25rem;
+}
 .sf-gap-6 {
   gap: 1.5rem;
 }
@@ -1373,6 +1426,9 @@ video {
 .sf-divide-gray-100 > :not([hidden]) ~ :not([hidden]) {
   --tw-divide-opacity: 1;
   border-color: rgb(243 244 246 / var(--tw-divide-opacity, 1));
+}
+.sf-self-center {
+  align-self: center;
 }
 .sf-overflow-auto {
   overflow: auto;
@@ -1499,6 +1555,10 @@ video {
 .sf-border-yellow-200 {
   --tw-border-opacity: 1;
   border-color: rgb(254 240 138 / var(--tw-border-opacity, 1));
+}
+.sf-bg-amber-400 {
+  --tw-bg-opacity: 1;
+  background-color: rgb(251 191 36 / var(--tw-bg-opacity, 1));
 }
 .sf-bg-black\/30 {
   background-color: rgb(0 0 0 / 0.3);
@@ -1665,6 +1725,9 @@ video {
   -o-object-fit: cover;
      object-fit: cover;
 }
+.sf-p-0 {
+  padding: 0px;
+}
 .sf-p-0\.5 {
   padding: 0.125rem;
 }
@@ -1686,6 +1749,14 @@ video {
 .sf-p-8 {
   padding: 2rem;
 }
+.sf-px-1 {
+  padding-left: 0.25rem;
+  padding-right: 0.25rem;
+}
+.sf-px-2 {
+  padding-left: 0.5rem;
+  padding-right: 0.5rem;
+}
 .sf-px-3 {
   padding-left: 0.75rem;
   padding-right: 0.75rem;
@@ -1702,6 +1773,10 @@ video {
   padding-left: 1.5rem;
   padding-right: 1.5rem;
 }
+.sf-py-0\.5 {
+  padding-top: 0.125rem;
+  padding-bottom: 0.125rem;
+}
 .sf-py-1 {
   padding-top: 0.25rem;
   padding-bottom: 0.25rem;
@@ -1709,6 +1784,14 @@ video {
 .sf-py-1\.5 {
   padding-top: 0.375rem;
   padding-bottom: 0.375rem;
+}
+.sf-py-10 {
+  padding-top: 2.5rem;
+  padding-bottom: 2.5rem;
+}
+.sf-py-16 {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
 }
 .sf-py-2 {
   padding-top: 0.5rem;
@@ -1726,8 +1809,19 @@ video {
   padding-top: 1rem;
   padding-bottom: 1rem;
 }
+.sf-py-5 {
+  padding-top: 1.25rem;
+  padding-bottom: 1.25rem;
+}
+.sf-py-8 {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
 .sf-pb-4 {
   padding-bottom: 1rem;
+}
+.sf-pt-3 {
+  padding-top: 0.75rem;
 }
 .sf-pt-4 {
   padding-top: 1rem;
@@ -1773,8 +1867,20 @@ video {
 .sf-font-semibold {
   font-weight: 600;
 }
+.sf-uppercase {
+  text-transform: uppercase;
+}
+.sf-capitalize {
+  text-transform: capitalize;
+}
+.sf-leading-relaxed {
+  line-height: 1.625;
+}
 .sf-leading-tight {
   line-height: 1.25;
+}
+.sf-tracking-wider {
+  letter-spacing: 0.05em;
 }
 .sf-text-blue-500 {
   --tw-text-opacity: 1;
@@ -2009,6 +2115,19 @@ video {
   --sf-accent-hover:    #1d4ed8;
   --sf-accent-light:    #eff6ff;
 
+  /* Status palette — light theme */
+  --sf-warning-bg:           #fffbeb;
+  --sf-warning-border:       #fde68a;
+  --sf-warning-text:         #92400e;
+  --sf-warning-text-strong:  #78350f;
+  --sf-danger-bg:            #fef2f2;
+  --sf-danger-border:        #fca5a5;
+  --sf-danger-text:          #b91c1c;
+  --sf-danger-text-strong:   #991b1b;
+  --sf-info-bg:              #eff6ff;
+  --sf-info-border:          #93c5fd;
+  --sf-info-text:            #1e40af;
+
   --sf-shadow-sm:       0 1px 2px 0 rgb(0 0 0 / 0.05);
   --sf-shadow-md:       0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
   --sf-shadow-lg:       0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
@@ -2025,6 +2144,7 @@ video {
 }
 
 /* ── Dark theme tokens — slate-950 inspired ─────────────── */
+#wpwrap.sf-dark,
 #smartfiles-wrap.sf-dark,
 #smartfiles-root.sf-dark {
   --sf-bg-primary:      #0f172a; /* slate-900 */
@@ -2051,6 +2171,19 @@ video {
   --sf-accent-hover:    #1d4ed8; /* blue-700 */
   --sf-accent-light:    #1e3a5f; /* blue-900-ish */
 
+  /* Status palette — dark theme (tinted backgrounds, bright readable text) */
+  --sf-warning-bg:           rgba(251, 191, 36, 0.10);
+  --sf-warning-border:       rgba(251, 191, 36, 0.35);
+  --sf-warning-text:         #fcd34d; /* amber-300 */
+  --sf-warning-text-strong:  #fde68a; /* amber-200 */
+  --sf-danger-bg:            rgba(248, 113, 113, 0.10);
+  --sf-danger-border:        rgba(248, 113, 113, 0.40);
+  --sf-danger-text:          #fca5a5; /* red-300 */
+  --sf-danger-text-strong:   #fecaca; /* red-200 */
+  --sf-info-bg:              rgba(96, 165, 250, 0.10);
+  --sf-info-border:          rgba(96, 165, 250, 0.35);
+  --sf-info-text:            #93c5fd; /* blue-300 */
+
   --sf-shadow-sm:       0 1px 2px 0 rgb(0 0 0 / 0.5);
   --sf-shadow-md:       0 4px 6px -1px rgb(0 0 0 / 0.6), 0 2px 4px -2px rgb(0 0 0 / 0.5);
   --sf-shadow-lg:       0 10px 15px -3px rgb(0 0 0 / 0.6), 0 4px 6px -4px rgb(0 0 0 / 0.5);
@@ -2060,6 +2193,7 @@ video {
 /* ── Global dark mode overrides ──────────────────────────── */
 /* .sf-dark is applied to both #smartfiles-wrap and #smartfiles-root */
 .sf-dark#smartfiles-wrap { color: #f1f5f9; background-color: #020617; }
+.sf-dark#wpwrap { color: #f1f5f9; background-color: #020617; }
 
 /* Text color remaps */
 .sf-dark .sf-text-gray-900, .sf-dark .sf-text-slate-900,
